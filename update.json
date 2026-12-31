@@ -1,0 +1,6 @@
+{
+  "versionName": "1.0.0",
+  "versionCode": 1,
+  "apkUrl": "https://github.com/hake-acc/hakecord-releases/releases/download/v1.0.0/Hakecord-1.0.0.apk",
+  "releaseNotes": "v1.0.0: First public release of Hakecord, a custom Discord mobile client with an injected plugin engine, native plugin toggles, floating HC quick panel, token grabber, cyan theme, no-typing mode, upsell hider, compact messages and title pin."
+}
